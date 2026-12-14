@@ -1,6 +1,6 @@
 """Write the product-photo prompt formula to entry.txt.
 
-The text is fixed: no input, no randomness, no network.
+The formula text is fixed: no input, no randomness, no network.
 Running this twice produces byte-identical output.
 The output directory comes from MAKEFUN_OUTPUT_DIR when set,
 and defaults to /output, where the grader reads entry.txt.
