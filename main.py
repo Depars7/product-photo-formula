@@ -2,7 +2,7 @@
 
 Sellers swap one bracketed slot at a time; the light and lens
 slots stay fixed across a set so a storefront looks matched.
-Deterministic by construction: no clock, no dice, no sockets.
+Deterministic by construction: no clock, no dice, no network.
 """
 
 from os import environ, makedirs
